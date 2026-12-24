@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="wom_painanticipation_fix"
+version="1.0.1"
+displayName="WoM Skill Client Crash Fix"
+authors="LakelandCleckner"
+displayURL="https://github.com/LakelandCleckner/wom-client-crashfix"
+description='''Stops Weapons of Miracles' Pain Anticipation, Latent Retribution and All Eyes On You skills from crashing the client (server-only code running on the client). Put it on both client and server.'''
+
+[[mixins]]
+config="wom_painanticipation_fix.mixins.json"
+
+[[dependencies.wom_painanticipation_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.wom_painanticipation_fix]]
+modId="wom"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
